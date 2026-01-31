@@ -1,0 +1,11 @@
+
+| Function           | Command |
+| ------------------ | ------- |
+| Power (Fan ON/OFF) | `0x08`  |
+| LED Light ON/OFF   | `0x07`  |
+| Speed 1            | `0x01`  |
+| Speed 2            | `0x02`  |
+| Speed 3            | `0x03`  |
+| Speed 4            | `0x04`  |
+| Speed 5            | `0x05`  |
+| Speed 6            | `0x15`  |
